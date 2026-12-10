@@ -1,66 +1,33 @@
 # NLP Coursework and Practice
 
-This repository contains the notebooks and exercises I worked on during my university Natural Language Processing course.
+A collection of notebooks and exercises from my university Natural Language Processing course. I put this repository together to keep track of what I learned while working with English and Persian text.
 
-I created it to keep my NLP practice organized and to document what I learned while working with both English and Persian text.
+The notebooks range from basic text processing to small classification and word embedding experiments.
 
-## Repository Structure
+## Notebooks
 
-| Folder | Content |
-|---|---|
-| [`00_wordcloud`](00_wordcloud) | Creating word clouds and basic text visualizations |
-| [`01_text_extraction`](01_text_extraction) | Extracting text from websites, URLs, APIs, and datasets |
-| [`02_text_cleaning`](02_text_cleaning) | Cleaning text, tokenization, stopword removal, stemming, and lemmatization |
-| [`03_practice`](03_practice) | Practice exercises involving news text, NER, frequency analysis, and similarity |
-| [`04_vectorization`](04_vectorization) | One-Hot Encoding, Bag of Words, TF-IDF, and text classification |
-| [`05_embeddings`](05_embeddings) | Word embeddings, similarity and distance methods, and visualizations |
-| [`06_coursework`](06_coursework) | Class exercises and university NLP projects |
+| Folder | Topics |
+| --- | --- |
+| [00_wordcloud](00_wordcloud/) | Word clouds and text visualization |
+| [01_text_extraction](01_text_extraction/) | Collecting text from websites, APIs and datasets |
+| [02_text_cleaning](02_text_cleaning/) | Normalization, tokenization, stopwords, stemming and lemmatization |
+| [03_practice](03_practice/) | News text, named entity recognition, frequency and similarity |
+| [04_vectorization](04_vectorization/) | One-hot encoding, Bag of Words, TF-IDF and classification |
+| [05_embeddings](05_embeddings/) | Word embeddings, semantic similarity and distance |
+| [06_coursework](06_coursework/) | Class exercises and university projects |
 
-## Topics I Practiced
+I mainly worked with Python, Jupyter, Google Colab, NLTK, Hazm, spaCy, scikit-learn and Gensim.
 
-- Text extraction and web scraping
-- English and Persian text preprocessing
-- Tokenization and stopword removal
-- Stemming and lemmatization
-- Part-of-Speech tagging
-- Named Entity Recognition
-- Bag of Words and TF-IDF
-- Word2Vec and semantic similarity
-- Text classification using machine learning
-- Persian NLP with Hazm
+## Running the notebooks
 
-## Tools and Libraries
+Most of these notebooks were created in Google Colab. They can also be opened locally in Jupyter.
 
-Most of the work in this repository was done with:
+Read the setup cells first, install the libraries needed for the exercise, and run the cells in order from a fresh kernel. Some notebooks require separate datasets or changes to local file paths. Keep API credentials and private data out of Git.
 
-- Python
-- Jupyter Notebook and Google Colab
-- NLTK
-- Hazm
-- spaCy
-- scikit-learn
-- Gensim
-- pandas and NumPy
-- Requests and BeautifulSoup
-- Matplotlib
+See [NOTEBOOKS.md](NOTEBOOKS.md) for more details on reproducing the exercises.
 
-## Running the Notebooks
-
-Most notebooks were created in Google Colab.
-
-To run one of them:
-
-1. Open the notebook.
-2. Run the cells from top to bottom.
-3. Install the required packages when needed.
-4. Upload any required datasets locally.
-
-Private files and API credentials, such as `kaggle.json`, should not be added to the repository.
-
-## About This Repository
-
-This is a learning repository, so some notebooks are introductory exercises while others combine several NLP steps into small course projects.
+These are learning notebooks from different stages of the course, rather than a single application with a shared environment.
 
 ## License
 
-This repository is available under the MIT License.
+[MIT](LICENSE)
